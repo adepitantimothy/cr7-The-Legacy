@@ -6,8 +6,8 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="description" content="CR7 — The Legacy. An interactive, cinematic fan film about Cristiano Ronaldo in seven chapters.">
 <meta property="og:type" content="website"><meta property="og:title" content="CR7 — The Legacy"><meta property="og:description" content="An interactive film in seven chapters. 988 goals. 12 to go.">
-<meta property="og:image" content="https://adepitantimothy.github.io/cr7-the-legacy/img/share-card.jpg"><meta property="og:url" content="https://adepitantimothy.github.io/cr7-the-legacy/"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
-<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="CR7 — The Legacy"><meta name="twitter:image" content="https://adepitantimothy.github.io/cr7-the-legacy/img/share-card.jpg">
+<meta property="og:image" content="https://adepitantimothy.github.io/cr7-The-Legacy/img/share-card.jpg"><meta property="og:url" content="https://adepitantimothy.github.io/cr7-The-Legacy/"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="CR7 — The Legacy"><meta name="twitter:image" content="https://adepitantimothy.github.io/cr7-The-Legacy/img/share-card.jpg">
 <title>CR7 — The Legacy</title>
 <meta name="claude:search" content="A cinematic, documentary-style tribute website to Cristiano Ronaldo told in seven chapters, from Madeira and Sporting to Manchester, Madrid, Portugal and beyond. Visitors enter through a dark gate, watch a floodlit opening title sequence with an original in-browser score, scroll through pinned scenes, verified career numbers, a 3D field of 988 goal particles and a closing montage. Black and charcoal with silver type and restrained gold accents, like a premium sports documentary title sequence.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -1322,7 +1322,7 @@ const GOALS={n:988,asOf:'8 December 2026'}; // update these two when he scores
     confetti();try{if(typeof siuChant==='function')setTimeout(siuChant,1400)}catch(e){}}
 
   /* share */
-  const URL_='https://adepitantimothy.github.io/cr7-the-legacy/',TXT='CR7 — The Legacy. An interactive film about Cristiano Ronaldo, in seven chapters.';
+  const URL_='https://adepitantimothy.github.io/cr7-The-Legacy/',TXT='CR7 — The Legacy. An interactive film about Cristiano Ronaldo, in seven chapters.';
   $('#shWa').href='https://wa.me/?text='+encodeURIComponent(TXT+' '+URL_);$('#shX').href='https://twitter.com/intent/tweet?text='+encodeURIComponent(TXT)+'&url='+encodeURIComponent(URL_);
   if(navigator.share){const b=$('#shNative');b.hidden=false;b.onclick=()=>navigator.share({title:'CR7 — The Legacy',text:TXT,url:URL_}).catch(()=>{})}
   $('#shCopy').onclick=async()=>{let ok=false;try{await navigator.clipboard.writeText(URL_);ok=true}catch(e){}$('#shOk').textContent=ok?'Link copied.':'Copy this link: '+URL_}}
